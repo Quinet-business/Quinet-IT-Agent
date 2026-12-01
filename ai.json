@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "gemini": {
+    "model": "gemini-2.5-flash",
+    "secret_env": "GEMINI_API_KEY"
+  },
+  "groq": {
+    "model": "llama-3.3-70b-versatile",
+    "secret_env": "GROQ_API_KEY"
+  },
+  "max_retries": 3,
+  "timeout_seconds": 60
+}
